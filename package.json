@@ -9,6 +9,7 @@
     "api:setup": "cd apps/api && py -m venv .venv && .venv\\Scripts\\python -m pip install -e \".[dev]\"",
     "api:test": "cd apps/api && .venv\\Scripts\\python -m pytest -v",
     "api:lint": "cd apps/api && .venv\\Scripts\\python -m ruff check . && .venv\\Scripts\\python -m mypy app",
+    "api:migrate": "cd apps/api && .venv\\Scripts\\python -m alembic -c alembic.ini upgrade head",
     "gen:types": "apps\\api\\.venv\\Scripts\\python scripts/export_openapi.py && openapi-typescript packages/types/openapi.json -o packages/types/src/gen/schema.d.ts",
     "check:types-stale": "pnpm gen:types && git diff --exit-code packages/types"
   },
