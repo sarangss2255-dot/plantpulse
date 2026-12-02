@@ -28,3 +28,12 @@ Visual single-reset check on `/demo` (`pnpm --filter web dev`, served at `http:/
 - ✅ **No unstyled flash:** server-rendered HTML already includes the stylesheet link, Mantine CSS variables, and the date input markup; no console errors during load.
 
 Theme mapping verified in the browser: `--mantine-font-family` = token sans stack, `--mantine-radius-default` = `0.5rem` (token `radius.md`), `--mantine-color-pp-6` = `#2563eb` (token `color.primary`), and the shadcn primary button renders `rgb(37, 99, 235)`.
+
+### Task 11 — Environment configuration + documentation (2026-12-02)
+
+- **Env template:** `.env.example` documents every key with comments — `PP_DATABASE_URL` (dev default matching the Compose stack) plus empty `PP_GOOGLE_CLIENT_ID` / `PP_GOOGLE_CLIENT_SECRET` placeholders (Google sign-in lands in Milestone 2). No real secrets; `.env` remains git-ignored.
+- **Root dev scripts:** added `dev:web` (`pnpm --filter web dev`), `dev:mobile` (`pnpm --filter mobile start`), and `dev:api` (venv uvicorn with `app.main:create_app --factory --reload`). The factory flag is required because `app.main` exposes `create_app()` rather than a module-level `app`.
+- **Docs:** `docs/SETUP.md` (PowerShell quickstart: prerequisites, install, API venv, Compose, migrations, the three dev servers, env overrides, quality gates, contract regeneration, troubleshooting) and `docs/ARCHITECTURE.md` (monorepo map, web → Next rewrite → FastAPI → Postgres request flow, OpenAPI → `gen:types` → `api-client` contract pipeline, design-tokens → Tailwind/Mantine/NativeWind pipeline, tenancy preview). `README.md` now links both docs and carries the quickstart.
+- **Secrets gate:** `git grep -nE "(postgresql\+psycopg://[^p]|client_secret\s*=\s*[^\"']*[A-Za-z0-9]{8,})" -- "*.py" "*.ts" "*.tsx"` → exit 1, no matches.
+- **Quickstart verification (fresh PowerShell, documented order):** `pnpm install` → exit 0 (`Already up to date`); `pnpm api:setup` → exit 0 (venv reused, editable install rebuilt); `docker compose -f infrastructure/docker-compose.yml up -d` → exit 0 (container already running); `pnpm api:migrate` → exit 0 (baseline `0001`, no-op); `pnpm dev:web` → **HTTP 200** on `http://localhost:3000` (`GET / 200`), server stopped afterwards.
+- **Dev servers beyond the required check:** `pnpm dev:api` → `GET /health 200 {"status":"ok"}`; `pnpm dev:mobile` → Metro listening on `http://localhost:8081`. Both stopped after verification; no processes left on 8000/8081.
