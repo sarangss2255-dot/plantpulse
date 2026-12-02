@@ -4,3 +4,8 @@ packages:
 
 allowBuilds:
   "@parcel/watcher": true
+
+# NativeWind's Babel JSX runtime re-exports react-native-css-interop/jsx-runtime,
+# which pnpm's strict node_modules layout otherwise hides from Metro's resolver.
+publicHoistPattern:
+  - "react-native-css-interop"

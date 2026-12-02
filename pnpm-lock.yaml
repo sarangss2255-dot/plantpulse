@@ -294,9 +294,6 @@ importers:
       nativewind:
         specifier: ^4.2.7
         version: 4.2.7(ff4be391a551f26560d542ef646aede6)
-      react-native-css-interop:
-        specifier: 0.2.7
-        version: 0.2.7(ff4be391a551f26560d542ef646aede6)
       tailwindcss:
         specifier: ~3.4.19
         version: 3.4.19
