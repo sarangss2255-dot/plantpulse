@@ -1,5 +1,12 @@
 @import "@plantpulse/design-tokens/tokens.css";
 @import "tailwindcss";
+
+/* Mantine's CSS ships precompiled per component. ./mantine.css imports those
+   component styles but deliberately omits @mantine/core/styles/baseline.css
+   (Mantine's own CSS reset), so Tailwind preflight above remains the single
+   active reset for the app (Review Focus #1). */
+@import "./mantine.css";
+
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 
