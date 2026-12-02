@@ -2,7 +2,7 @@
   "extends": "@plantpulse/tsconfig/react-native",
   "compilerOptions": {
     "strict": true,
-    "types": ["jest", "expo"],
+    "types": ["jest", "expo", "expo/types"],
     "paths": {
       "@/*": ["./src/*", "./*"]
     }
