@@ -1,0 +1,1 @@
+"""PlantPulse API application package."""

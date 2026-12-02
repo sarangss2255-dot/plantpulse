@@ -1,0 +1,10 @@
+{
+  "name": "@plantpulse/api",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "lint": ".\\.venv\\Scripts\\python -m ruff check . && .\\.venv\\Scripts\\python -m mypy app",
+    "typecheck": ".\\.venv\\Scripts\\python -m mypy app",
+    "test": ".\\.venv\\Scripts\\python -m pytest -v"
+  }
+}

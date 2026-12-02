@@ -5,9 +5,12 @@
   "scripts": {
     "lint": "turbo run lint",
     "typecheck": "turbo run typecheck",
-    "test": "turbo run test"
+    "test": "turbo run test",
+    "api:setup": "cd apps/api && py -m venv .venv && .venv\\Scripts\\python -m pip install -e \".[dev]\"",
+    "api:test": "cd apps/api && .venv\\Scripts\\python -m pytest -v",
+    "api:lint": "cd apps/api && .venv\\Scripts\\python -m ruff check . && .venv\\Scripts\\python -m mypy app"
   },
   "devDependencies": {
-    "turbo": "^2.11.13"
+    "turbo": "2.11.13"
   }
 }

@@ -186,8 +186,10 @@ importers:
   .:
     devDependencies:
       turbo:
-        specifier: ^2.11.13
+        specifier: 2.11.13
         version: 2.11.13
+
+  apps/api: {}
 
 packages:
 
