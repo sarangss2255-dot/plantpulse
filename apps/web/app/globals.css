@@ -1,0 +1,98 @@
+@import "@plantpulse/design-tokens/tokens.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--pp-font-sans);
+  --font-mono: var(--pp-font-mono);
+  --font-heading: var(--pp-font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: var(--pp-radius-sm);
+  --radius-md: var(--pp-radius-md);
+  --radius-lg: var(--pp-radius-lg);
+  --radius-xl: var(--pp-radius-lg);
+}
+
+/* shadcn color slots mapped to PlantPulse design tokens (single source).
+   No literal colors here — edit packages/design-tokens instead. */
+:root {
+  --background: var(--pp-color-background);
+  --foreground: var(--pp-color-foreground);
+  --card: var(--pp-color-background);
+  --card-foreground: var(--pp-color-foreground);
+  --popover: var(--pp-color-background);
+  --popover-foreground: var(--pp-color-foreground);
+  --primary: var(--pp-color-primary);
+  --primary-foreground: var(--pp-color-primary-foreground);
+  --secondary: var(--pp-color-secondary);
+  --secondary-foreground: var(--pp-color-secondary-foreground);
+  --muted: var(--pp-color-muted);
+  --muted-foreground: var(--pp-color-muted-foreground);
+  --accent: var(--pp-color-accent);
+  --accent-foreground: var(--pp-color-secondary-foreground);
+  --destructive: var(--pp-color-destructive);
+  --border: var(--pp-color-border);
+  --input: var(--pp-color-input);
+  --ring: var(--pp-color-ring);
+  --chart-1: var(--pp-color-chart-1);
+  --chart-2: var(--pp-color-chart-2);
+  --chart-3: var(--pp-color-chart-3);
+  --chart-4: var(--pp-color-chart-4);
+  --sidebar: var(--pp-color-muted);
+  --sidebar-foreground: var(--pp-color-foreground);
+  --sidebar-primary: var(--pp-color-primary);
+  --sidebar-primary-foreground: var(--pp-color-primary-foreground);
+  --sidebar-accent: var(--pp-color-accent);
+  --sidebar-accent-foreground: var(--pp-color-secondary-foreground);
+  --sidebar-border: var(--pp-color-border);
+  --sidebar-ring: var(--pp-color-ring);
+  --radius: var(--pp-radius-md);
+  --radius-sm: var(--pp-radius-sm);
+  --radius-md: var(--pp-radius-md);
+  --radius-lg: var(--pp-radius-lg);
+  --radius-xl: var(--pp-radius-lg);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
