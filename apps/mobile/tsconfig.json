@@ -1,0 +1,19 @@
+{
+  "extends": "@plantpulse/tsconfig/react-native",
+  "compilerOptions": {
+    "strict": true,
+    "types": ["jest", "expo"],
+    "paths": {
+      "@/*": ["./src/*", "./*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "nativewind-env.d.ts",
+    "src/app/index.tsx"
+  ],
+  "exclude": ["node_modules"]
+}
