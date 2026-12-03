@@ -4,7 +4,7 @@ Windows PowerShell quickstart for running PlantPulse locally. All commands below
 PowerShell and assume the repository root:
 
 ```powershell
-cd C:\Users\saran\my_project\PlantPulse
+cd <your clone of the repository>   # e.g. C:\path\to\PlantPulse
 ```
 
 ## Prerequisites
