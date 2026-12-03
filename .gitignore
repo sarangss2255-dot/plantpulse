@@ -5,10 +5,12 @@ build/
 .turbo/
 __pycache__/
 .venv/
+*.egg-info/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 *.env
+.env.*
 !.env.example
 coverage/
 .expo/

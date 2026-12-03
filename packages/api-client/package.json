@@ -1,0 +1,22 @@
+{
+  "name": "@plantpulse/api-client",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@plantpulse/types": "workspace:*",
+    "openapi-fetch": "^0.17.0"
+  },
+  "devDependencies": {
+    "@plantpulse/tsconfig": "workspace:*",
+    "typescript": "^5",
+    "vitest": "^5.1.2"
+  }
+}

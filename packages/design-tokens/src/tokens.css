@@ -1,0 +1,54 @@
+/* PlantPulse design tokens — CSS custom properties.
+   Values must stay identical to src/tokens.ts (single source of truth). */
+:root {
+  /* color */
+  --pp-color-background: #ffffff;
+  --pp-color-foreground: #09090b;
+  --pp-color-primary: #2563eb;
+  --pp-color-primary-foreground: #ffffff;
+  --pp-color-secondary: #f4f4f5;
+  --pp-color-secondary-foreground: #18181b;
+  --pp-color-muted: #fafafa;
+  --pp-color-muted-foreground: #71717a;
+  --pp-color-accent: #e4e4e7;
+  --pp-color-destructive: #dc2626;
+  --pp-color-border: #e4e4e7;
+  --pp-color-input: #e4e4e7;
+  --pp-color-ring: #2563eb;
+  --pp-color-success: #16a34a;
+  --pp-color-warning: #d97706;
+  --pp-color-chart-1: #2563eb;
+  --pp-color-chart-2: #16a34a;
+  --pp-color-chart-3: #d97706;
+  --pp-color-chart-4: #7c3aed;
+
+  /* space (4px scale) */
+  --pp-space-1: 0.25rem;
+  --pp-space-2: 0.5rem;
+  --pp-space-3: 0.75rem;
+  --pp-space-4: 1rem;
+  --pp-space-5: 1.25rem;
+  --pp-space-6: 1.5rem;
+  --pp-space-7: 1.75rem;
+  --pp-space-8: 2rem;
+  --pp-space-9: 2.25rem;
+  --pp-space-10: 2.5rem;
+  --pp-space-11: 2.75rem;
+  --pp-space-12: 3rem;
+
+  /* radius */
+  --pp-radius-sm: 0.25rem;
+  --pp-radius-md: 0.5rem;
+  --pp-radius-lg: 0.75rem;
+  --pp-radius-full: 9999px;
+
+  /* font */
+  --pp-font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --pp-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  --pp-font-size-xs: 0.75rem;
+  --pp-font-size-sm: 0.875rem;
+  --pp-font-size-base: 1rem;
+  --pp-font-size-lg: 1.125rem;
+  --pp-font-size-xl: 1.25rem;
+  --pp-font-size-2xl: 1.5rem;
+}
