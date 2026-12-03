@@ -63,7 +63,10 @@ PostgreSQL (infrastructure/docker-compose.yml)
 
 Auth transport follows the same split: the web app keeps its session pair in httpOnly
 cookies behind the rewrite and CSRF protection, while the mobile app calls FastAPI
-directly at `http://<host>:8000` with bearer tokens. Milestone 1 contains only the API
+directly at `http://<host>:8000` with bearer tokens. Note the host differs per mobile
+target: the Android emulator reaches the host machine at `10.0.2.2` (never `localhost`,
+which is the emulator itself), while the iOS simulator and web share the host's
+`localhost`. Milestone 1 contains only the API
 health endpoint and no web API routes, so the rewrite rule is added together with the
 first API-backed screen in Milestone 2; the typed client below is what those screens will
 use on both platforms.
